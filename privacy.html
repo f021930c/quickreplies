@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuickReplies Extension — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: #111827; }
+    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+    h2 { margin-top: 2rem; font-size: 1.3rem; }
+    .meta { color: #6b7280; margin-bottom: 2rem; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 0.95rem; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>QuickReplies Extension Privacy Policy</h1>
+  <p class="meta"><strong>Effective Date:</strong> November 25, 2026</p>
+
+  <h2>1. Local-First Storage</h2>
+  <p>QuickReplies stores all messages, categories, settings, and embedded images locally on your device using browser <code>IndexedDB</code> and <code>chrome.storage</code>. No account is required to use QuickReplies.</p>
+
+  <h2>2. Zero Tracking, Telemetry, or Third-Party Sharing</h2>
+  <ul>
+    <li><strong>No Analytics or Telemetry:</strong> QuickReplies includes zero tracking scripts, analytics SDKs, or telemetry beacons.</li>
+    <li><strong>No Backend Server:</strong> We do not operate any backend server and never collect, transmit, or sell your message content or personal information.</li>
+    <li><strong>No Browsing Surveillance:</strong> QuickReplies does not request <code>&lt;all_urls&gt;</code> background permissions and never monitors the websites you visit. It uses <code>activeTab</code> + <code>scripting</code> solely when you click <strong>Copy</strong> or <strong>Fill &amp; Copy</strong> to paste your chosen snippet directly at your cursor position.</li>
+    <li><strong>No External Assets:</strong> All fonts and icons are bundled locally or provided by your operating system.</li>
+  </ul>
+
+  <h2>3. Optional Google Drive Backup (<code>appDataFolder</code>)</h2>
+  <p>If you optionally enable Google Account Synchronisation:</p>
+  <ul>
+    <li>Authentication is performed directly between your Chrome browser and Google via <code>chrome.identity</code> OAuth 2.0.</li>
+    <li>QuickReplies requests <strong>only</strong> the non-sensitive <code>https://www.googleapis.com/auth/drive.appdata</code> permission scope.</li>
+    <li>Your backup file (<code>quickreplies-backup-v1.json</code>) is stored solely in your own Google Drive's private <code>appDataFolder</code>.</li>
+    <li>QuickReplies has <strong>zero access</strong> to your personal Google Drive documents, Gmail, Contacts, or Calendar.</li>
+    <li>QuickReplies' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li>You may disconnect Google Sync at any time from <strong>Settings &rarr; Google Sync</strong>.</li>
+  </ul>
+
+  <h2>4. Local Content Sanitisation</h2>
+  <p>All rich-text formatting and JSON imports are sanitised locally via DOMPurify to prevent stored XSS or unsafe HTML execution.</p>
+
+  <h2>5. Contact</h2>
+  <p>For questions about this Privacy Policy, contact <a href="mailto:shawnlfaleiro@gmail.com">shawnlfaleiro@gmail.com</a>.</p>
+
+  <footer>
+    <p><a href="./index.html">&larr; Back to QuickReplies Homepage</a></p>
+  </footer>
+</body>
+</html>
